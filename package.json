@@ -1,0 +1,11 @@
+{
+  "name": "normo-showcase",
+  "version": "1.0.0",
+  "description": "Üretim kod tabanından çıkarılmış, sırsız mühendislik bileşenleri: AdMob SSV doğrulama, RevenueCat webhook sınıflandırma, çevrimdışı analitik kuyruğu.",
+  "scripts": {
+    "test": "node --test src/**/*.test.js"
+  },
+  "keywords": ["admob-ssv", "revenuecat", "webhook", "analytics", "nodejs", "security"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
